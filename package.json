@@ -11,7 +11,7 @@
   "dependencies": {
     "cheerio": "^1.0.0",
     "framer-motion": "^12.9.1",
-    "next": "15.3.1",
+    "next": "15.5.31",
     "openai": "^4.96.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
@@ -23,7 +23,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.3.1",
+    "eslint-config-next": "15.5.31",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
